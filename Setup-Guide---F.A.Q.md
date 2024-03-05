@@ -1,3 +1,5 @@
+# [Video Preview](https://www.youtube.com/watch?v=717lsB_jEAI)
+
 # Installation:
 
 ## For Windows users:
