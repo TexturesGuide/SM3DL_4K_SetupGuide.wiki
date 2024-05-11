@@ -54,6 +54,9 @@ Enjoy!
 
 # F.A.Q (Frequently Asked Questions):
 
+## Optional - 60 FPS Support:
+There is no way to get native 60 fps currently. However, its very easy to get interpolated 60 fps using Frame Generation, which will work on pretty much any AMD and NVIDIA GPU-equipped PC. There might be free tools out there that do this, but this paid tool is one that has been confirmed to work so far. You can download it from here [https://store.steampowered.com/app/993090/Lossless_Scaling/](https://store.steampowered.com/app/993090/Lossless_Scaling/)) and enable the Frame Generation option inside of the program. That's it!
+
 ## The game crashes on startup! ("A fatal error occured" or something similar to that)
 
 This can occur for various reasons:
