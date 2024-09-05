@@ -72,7 +72,7 @@ Enjoy!
 
 ## How do I set up 60 FPS?
 
-It is possible to display at 60 & 120 fps using [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/), a tool which can be bought on Steam (I'm not sponsored by them, but I like the tool). It can interpolate frames in-game to give the appearance of 60 fps or higher, without any of the drawbacks of a cheat code or patch. **There will be NO game breaking bugs or glitches using lossless scaling, as it's only active a post processing effect.**
+It is possible to display at 60 & 120 fps using [Lossless Scaling](https://store.steampowered.com/app/993090/Lossless_Scaling/), a tool which can be bought on Steam (I'm not sponsored by them, but I like the tool). It can interpolate frames in-game to give the appearance of 60 fps or higher, without any of the drawbacks of a cheat code or patch. **There will be NO game breaking bugs or glitches using lossless scaling, as it's only active a post processing effect, but there will be some artifacts.**
 
 **Here is some important information about using Lossless Scaling to get higher FPS:**
 
@@ -82,6 +82,8 @@ It is possible to display at 60 & 120 fps using [Lossless Scaling](https://store
 * **A somewhat modern GPU is required**, preferably an RTX or recent AMD GPU.
 
 Whether or not it's worth getting is for you to decide! Of course, playing the game in it's intended frame rate is a perfectly good experience as well, so don't feel forced to use this tool to have a good time.
+
+_Recommended settings in Lossless Scaling:_ [https://imgur.com/a/pDZFLHn](https://imgur.com/a/pDZFLHn)
 
 ## The game crashes on startup! ("A fatal error occured" or something similar to that)
 
