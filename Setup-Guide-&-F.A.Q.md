@@ -85,6 +85,10 @@ Whether or not it's worth getting is for you to decide! Of course, playing the g
 
 _Recommended settings in Lossless Scaling:_ [https://imgur.com/a/pDZFLHn](https://imgur.com/a/pDZFLHn)
 
+**When Lossless Scaling is started, make sure that the "Scale" button is pressed and says "Upscaling" (when you press it it'll count down from 5 to 0, then start the effect).**
+
+![](https://i.imgur.com/UUwEys9.png)
+
 ## The game crashes on startup! ("A fatal error occured" or something similar to that)
 
 This can occur for various reasons:
